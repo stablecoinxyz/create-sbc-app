@@ -110,8 +110,6 @@ VITE_CHAIN=base          # Base mainnet
 VITE_CHAIN=baseSepolia   # Base Sepolia testnet
 ```
 
-**Note:** Radius Testnet is not currently supported by the Dynamic wallet provider. Use the base `react` template for Radius Testnet support.
-
 ## Building for Production
 
 ```bash

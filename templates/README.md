@@ -8,7 +8,7 @@ This directory contains ready-to-use templates for quickly starting new projects
 
 **Best for:** Applications with custom wallet integrations, rapid prototyping, production use
 
-**Supported Chains:** Base Sepolia, Base, Radius Testnet
+**Supported Chains:** Base Sepolia, Base
 
 **Features:**
 - Direct wallet connection (MetaMask, Coinbase Wallet, WalletConnect)
@@ -23,7 +23,7 @@ This directory contains ready-to-use templates for quickly starting new projects
 
 **Best for:** Applications requiring embedded wallets with social logins
 
-**Supported Chains:** Base Sepolia, Base (Radius Testnet not supported by Dynamic)
+**Supported Chains:** Base Sepolia, Base
 
 **Features:**
 - Dynamic SDK integration for embedded wallets
@@ -42,7 +42,7 @@ This directory contains ready-to-use templates for quickly starting new projects
 
 **Best for:** DeFi applications leveraging EIP-2612 permits and advanced gasless patterns
 
-**Supported Chains:** Base Sepolia, Base (Radius Testnet not supported by Para)
+**Supported Chains:** Base Sepolia, Base
 
 **Features:**
 - Para wallet integration

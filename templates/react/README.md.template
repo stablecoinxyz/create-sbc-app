@@ -18,7 +18,7 @@ cp .env.example .env # Optional: for local overrides
 
 Edit `.env` and add your SBC API key and Chain, with the optional for a custom RPC:
 ```bash
-# Supported chains: "baseSepolia" | "base" | "radiusTestnet"
+# Supported chains: "baseSepolia" | "base"
 VITE_CHAIN={{chain}}
 # Custom RPC URL (optional) - e.g. get one from Alchemy at https://dashboard.alchemy.com/apps
 VITE_RPC_URL=
@@ -110,7 +110,6 @@ This app is configured for **{{chain}}**. To use a different chain:
    ```bash
    VITE_CHAIN=base          # Base mainnet
    VITE_CHAIN=baseSepolia   # Base Sepolia testnet
-   VITE_CHAIN=radiusTestnet # Radius testnet
    ```
 
 2. Restart your development server after changing the chain

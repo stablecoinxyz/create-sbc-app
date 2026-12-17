@@ -2,7 +2,6 @@ import { DynamicContextProvider, useDynamicContext, DynamicUserProfile, DynamicW
 import { EthereumWalletConnectors } from '@dynamic-labs/ethereum';
 import { ZeroDevSmartWalletConnectors } from '@dynamic-labs/ethereum-aa';
 import { useSbcDynamic } from '@stablecoin.xyz/react';
-import { radiusTestnet, radius, SBC_CONTRACT_ADDRESS_RADIUS } from '@stablecoin.xyz/core';
 import { baseSepolia, base, type Chain } from 'viem/chains';
 import { createPublicClient, http, getAddress, parseUnits, encodeFunctionData, erc20Abi } from 'viem';
 import { useEffect, useState } from 'react';
@@ -11,8 +10,6 @@ import './App.css';
 const getChain = () => {
   const chainEnv = import.meta.env.VITE_CHAIN;
   if (chainEnv === 'base') return base;
-  if (chainEnv === 'radiusTestnet') return radiusTestnet;
-  if (chainEnv === 'radius') return radius;
   return baseSepolia;
 };
 
@@ -22,14 +19,12 @@ const rpcUrl = import.meta.env.VITE_RPC_URL;
 const SBC_TOKEN_ADDRESS = (chain: Chain) => {
   if (chain.id === baseSepolia.id) return '0xf9FB20B8E097904f0aB7d12e9DbeE88f2dcd0F16';
   if (chain.id === base.id) return '0xfdcC3dd6671eaB0709A4C0f3F53De9a333d80798';
-  if (chain.id === radiusTestnet.id || chain.id === radius.id) return SBC_CONTRACT_ADDRESS_RADIUS;
   throw new Error('Unsupported chain');
 };
 
 const SBC_DECIMALS = (chain: Chain) => {
   if (chain.id === baseSepolia.id) return 6;
   if (chain.id === base.id) return 18;
-  if (chain.id === radiusTestnet.id || chain.id === radius.id) return 6;
   throw new Error('Unsupported chain');
 };
 
@@ -38,8 +33,6 @@ const getTokenSymbol = () => 'SBC';
 const chainExplorer = (chain: Chain) => {
   if (chain.id === baseSepolia.id) return 'https://sepolia.basescan.org';
   if (chain.id === base.id) return 'https://basescan.org';
-  if (chain.id === radiusTestnet.id) return 'https://testnet.radiustech.xyz/testnet/explorer';
-  if (chain.id === radius.id) return 'https://network.radiustech.xyz';
   return '';
 };
 

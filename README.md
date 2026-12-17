@@ -34,14 +34,14 @@ Arguments:
 Options:
   -V, --version           output the version number
   -t, --template <type>   Template to use: react, react-dynamic, react-para, or react-turnkey
-  -c, --chain <chain>     Chain to use: baseSepolia, base, radiusTestnet, or radius
+  -c, --chain <chain>     Chain to use: baseSepolia or base
   --api-key <apiKey>      Your SBC API key for immediate configuration
   --wallet <wallet>       Wallet integration (not yet implemented)
   -h, --help             display help for command
 
 Examples:
   $ npx create-sbc-app my-app
-  $ npx create-sbc-app my-app --template react --chain radius
+  $ npx create-sbc-app my-app --template react --chain baseSepolia
   $ npx create-sbc-app my-app --template react-dynamic --chain base
   $ npx create-sbc-app my-app --template react-para --api-key your-key
   $ npx create-sbc-app my-app --template react-turnkey --chain base
@@ -55,8 +55,6 @@ Available Templates:
 Available Chains:
   - baseSepolia     Base Sepolia testnet (default)
   - base            Base mainnet
-  - radiusTestnet   Radius testnet (react template only - not supported by Dynamic, Para, or Turnkey)
-  - radius          Radius mainnet (react template only - not supported by Dynamic, Para, or Turnkey)
 ```
 
 ## ✨ Features
@@ -99,7 +97,7 @@ The React template includes comprehensive, production-ready examples:
 npx create-sbc-app my-app
 ```
 
-**Supported Chains:** Base Sepolia, Base, Radius Testnet, Radius Mainnet
+**Supported Chains:** Base Sepolia, Base
 
 **Features:**
 - Fast development setup
@@ -117,7 +115,7 @@ npx create-sbc-app my-app
 npx create-sbc-app my-app --template react-dynamic
 ```
 
-**Supported Chains:** Base Sepolia, Base (Radius Testnet not supported)
+**Supported Chains:** Base Sepolia, Base
 
 **Features:**
 - Dynamic SDK integration for embedded wallets
@@ -135,7 +133,7 @@ npx create-sbc-app my-app --template react-dynamic
 npx create-sbc-app my-app --template react-para
 ```
 
-**Supported Chains:** Base Sepolia, Base (Radius Testnet not supported)
+**Supported Chains:** Base Sepolia, Base
 
 **Features:**
 - Para wallet integration
@@ -153,7 +151,7 @@ npx create-sbc-app my-app --template react-para
 npx create-sbc-app my-app --template react-turnkey
 ```
 
-**Supported Chains:** Base Sepolia, Base (Radius Testnet not supported)
+**Supported Chains:** Base Sepolia, Base
 
 **Features:**
 - Turnkey embedded wallet integration with passkey authentication
@@ -185,7 +183,7 @@ The template includes comprehensive environment configuration:
 # Your SBC API key (get from SBC dashboard)
 VITE_SBC_API_KEY=your_api_key_here
 
-# Supported chains: "baseSepolia" | "base" | "radiusTestnet" | "radius"
+# Supported chains: "baseSepolia" | "base"
 VITE_CHAIN="baseSepolia"
 ```
 
@@ -216,7 +214,7 @@ cp .env.template .env
 
 # then ensure your .env has the environment variables set up
 
-# Supported chains: "baseSepolia" | "base" | "radiusTestnet" | "radius"
+# Supported chains: "baseSepolia" | "base"
 VITE_CHAIN="baseSepolia"
 # Custom RPC URL (optional) - e.g. get one from Alchemy at https://dashboard.alchemy.com/apps
 VITE_RPC_URL=

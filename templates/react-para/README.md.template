@@ -117,8 +117,6 @@ VITE_CHAIN=base          # Base mainnet
 VITE_CHAIN=baseSepolia   # Base Sepolia testnet
 ```
 
-**Note:** Radius Testnet is not currently supported by the Para wallet provider. Use the base `react` template for Radius Testnet support.
-
 ### Permit Configuration
 Customize permit parameters in your application logic:
 - Deadline (expiration time)
