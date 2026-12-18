@@ -4,16 +4,19 @@ import prompts from 'prompts';
 import { copyTemplate } from './copyTemplate.js';
 import path from 'path';
 import fs from 'fs-extra';
+import { createRequire } from 'module';
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const require = createRequire(import.meta.url);
+const { version } = require('../package.json') as { version: string };
 
 const program = new Command();
 
 program
   .name('create-sbc-app')
   .description('Create a new SBC App Kit project with an opinionated template')
-  .version('0.4.0')
+  .version(version)
   .argument('[project-directory]', 'Directory to create the new app in')
   .option('-t, --template <template>', 'Template to use: react, react-dynamic, react-para, or react-turnkey')
   .option('-c, --chain <chain>', 'Chain to use: baseSepolia or base')
